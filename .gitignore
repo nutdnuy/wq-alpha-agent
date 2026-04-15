@@ -1,0 +1,8 @@
+venv/
+.venv/
+.streamlit/secrets.toml
+.env
+__pycache__/
+*.pyc
+.DS_Store
+*.egg-info/
